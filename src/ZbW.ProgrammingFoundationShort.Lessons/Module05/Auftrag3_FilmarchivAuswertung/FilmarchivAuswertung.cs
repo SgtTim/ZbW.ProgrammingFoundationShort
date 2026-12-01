@@ -53,8 +53,6 @@ public static class FilmarchivAuswertung
           .Where(_movies => _movies.Value >= 2000)
           .OrderBy(_movies => _movies.Value);
 
-    var oldestMovie = _movies
-          .Where(_movies => _movies.Value == )
     Console.WriteLine("-----Ausgabe mit Linq-----");
     foreach (var keyPair in moviesFrom2000)
     {

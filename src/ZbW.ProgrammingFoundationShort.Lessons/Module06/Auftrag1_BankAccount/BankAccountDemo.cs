@@ -16,14 +16,25 @@ public static class BankAccountDemo
 {
   public static void Start()
   {
-    // TODO 1: Zwei BankAccount-Objekte erstellen
-    //         var konto1 = new BankAccount("Anna", 1000m);
-    //         var konto2 = new BankAccount("Bob");
+    var konto1 = new BankAccount("Anna", 1000m);
+    var konto2 = new BankAccount("Bob");
 
-    // TODO 2: Transaktionen durchführen
-    //         konto1.Deposit(200m);
-    //         bool erfolg = konto1.Withdraw(1500m); // soll false zurückgeben
+    Console.WriteLine($"Versuche Geld zu deponieren...");
+    konto1.Deposit(200m);
+    Console.WriteLine(konto1.ToString());
 
-    // TODO 3: ToString() aufrufen und ausgeben
+    Console.WriteLine($"Versuche Geld abzuheben...");
+    bool erfolg1 = konto1.Withdraw(1500m); // soll false zurückgeben
+    Console.WriteLine($"Ergebnis Withdraw: {erfolg1}");
+    Console.WriteLine(konto1.ToString());
+
+    Console.WriteLine($"Versuche Geld zu deponieren...");
+    konto2.Deposit(200m);
+    Console.WriteLine(konto2.ToString());
+
+    Console.WriteLine($"Versuche Geld abzuheben...");
+    bool erfolg2 = konto2.Withdraw(100m); // soll false zurückgeben
+    Console.WriteLine($"Ergebnis Withdraw: {erfolg2}");
+    Console.WriteLine(konto2.ToString());
   }
 }

@@ -10,40 +10,51 @@ public class Person
   private int _age;
   private string _email = "";
 
-  // TODO: Name-Property mit Validierung (nicht leer)
   public string Name
   {
     get => _name;
     set
     {
-      // TODO: if empty -> throw ArgumentException
+      if (String.IsNullOrEmpty(value))
+      {
+        throw new ArgumentException("Name is null oder leer!");
+      }
       _name = value;
     }
   }
-
-  // TODO: Age-Property mit Validierung (0-120)
+  
   public int Age
   {
     get => _age;
     set
     {
-      // TODO: if < 0 || > 120 -> throw ArgumentOutOfRangeException
+      if (value < 0 || value > 120)
+      {
+        throw new ArgumentOutOfRangeException("Alter muss grösser 0 und kleiner 120 sein.");
+      }
       _age = value;
     }
   }
 
-  // TODO: Email-Property mit Validierung (enthält @)
   public string Email
   {
     get => _email;
     set
     {
-      // TODO: if !Contains("@") -> throw ArgumentException
+      if (!value.Contains("@"))
+      {
+        throw new ArgumentException("Email muss ein @ beinhalten!");
+      }
       _email = value;
     }
   }
 
-  // TODO: Konstruktor mit name, age und email ergänzen.
+  public Person(string name, int age, string email)
+  {
+    Name = name;
+    Age = age;
+    Email = email;
+  }
 
   public override string ToString()
   {

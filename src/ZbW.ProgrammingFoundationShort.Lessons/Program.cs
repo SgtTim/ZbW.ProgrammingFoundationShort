@@ -36,12 +36,12 @@ internal static class Program
     // ---- Modul 05 ----
     // Application.Run(new ZbW.ProgrammingFoundationShort.Lessons.Module05.Auftrag1_Einkaufsliste.EinkaufslisteForm());
     // Application.Run(new ZbW.ProgrammingFoundationShort.Lessons.Module05.Auftrag2_WoerterbuchApp.WoerterbuchAppForm());
-     ZbW.ProgrammingFoundationShort.Lessons.Module05.Auftrag3_FilmarchivAuswertung.FilmarchivAuswertung.Start();
+    // ZbW.ProgrammingFoundationShort.Lessons.Module05.Auftrag3_FilmarchivAuswertung.FilmarchivAuswertung.Start();
 
     // ---- Modul 06 ----
     // ZbW.ProgrammingFoundationShort.Lessons.Module06.Auftrag1_BankAccount.BankAccountDemo.Start();
     // Application.Run(new ZbW.ProgrammingFoundationShort.Lessons.Module06.Auftrag2_FahrzeugVerwaltung.FahrzeugVerwaltungForm());
-    // ZbW.ProgrammingFoundationShort.Lessons.Module06.Auftrag3_ValidierteProperties.PersonDemo.Start();
+     ZbW.ProgrammingFoundationShort.Lessons.Module06.Auftrag3_ValidierteProperties.PersonDemo.Start();
 
     // ---- Modul 07 ----
     // ZbW.ProgrammingFoundationShort.Lessons.Module07.Auftrag1_ReferenzExperiment.ReferenzExperimentDemo.Start();

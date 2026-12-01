@@ -11,11 +11,28 @@ namespace ZbW.ProgrammingFoundationShort.Lessons.Module06.Auftrag2_FahrzeugVerwa
 
 public class Vehicle
 {
-  // TODO 1: Properties Make, Model, Year, Price
+  private string _marke { get; }
+  private string _modell { get; }
+  private int _jahr { get; }
+  public decimal _price { get; }
+  private int _age { get; }
 
-  // TODO 2: Konstruktor Vehicle(string make, string model, int year, decimal price)
+  public Vehicle(string marke, string modell, int year, decimal price)
+  {
+    if (price <= 0)
+    {
+      return;
+    }
+    _marke = marke;
+    _modell = modell;
+    _jahr = year;
+    _price = price;
+  }
 
-  // TODO 3: Property Age
+  public int Age => DateTime.Now.Year - _jahr;
 
-  // TODO 4: Methode Description()
+  public string Description()
+  {
+    return $"{_marke} {_modell} - {_price:F2} CHF (Alter: {Age} Jahre)";
+  }
 }
